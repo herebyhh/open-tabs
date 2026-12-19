@@ -87,12 +87,12 @@ Open the newest file in [feed](feed/). Put the new entry at the top. This is eno
 
 ```md
 # Another ceiling
-Spaces
+Spaces · 2026-12-18
 
 [Look up.](https://panns.com/page/the-building)
 ```
 
-A unique title, a one-word topic, a blank line, then ordinary Markdown. The topic becomes a filter automatically. There’s no separate list to maintain.
+A unique title, a one-word topic and publication date on one line (`Spaces · YYYY-MM-DD`), a blank line, then ordinary Markdown. The topic becomes a filter automatically. There’s no separate list to maintain.
 
 <details>
 <summary><strong>Images, credits, tables and links</strong></summary>
@@ -101,7 +101,7 @@ Give a leading image its own paragraph and it appears above the title. Paths sta
 
 ```md
 # Translucent
-Objects
+Objects · 2026-12-18
 
 ![Two overlapping sheets of blue acrylic](frost.svg)
 
