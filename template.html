@@ -27,6 +27,18 @@ p{margin:10px 0}
 table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
 td,th{border-bottom:1px solid #ddddd6;padding:9px 0}
 th:first-child{text-align:left}
+.note{display:block;font:13px/1.45 system-ui,sans-serif;text-transform:none;letter-spacing:0}
+#silence h2{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#silence h2:focus-within{position:static;clip-path:none;width:auto;height:auto}
+blockquote{margin:24px 0 18px;font:clamp(34px,3.4vw,52px)/1.08 Georgia,serif;letter-spacing:-.04em;text-wrap:balance}
+blockquote+p{font-size:13px;color:#65655e}
+#frosted ol{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+#frosted li{border-top:1px solid #cfcec7}
+#frosted li a{display:flex;justify-content:space-between;padding:12px 0;text-decoration:none;font-size:14px}
+#frosted li a:after{content:'↗';color:#66675e}
+#elsewhere table{font-size:14px;line-height:1.35}
+#elsewhere :is(td,th):nth-child(2){padding-inline:12px}
+#elsewhere :is(td,th):last-child{text-align:right}
 @media(max-width:950px){main{columns:2}}
 @media(max-width:620px){main{columns:1}body{padding:24px 6vw}}
 </style>

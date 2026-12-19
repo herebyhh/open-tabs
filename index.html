@@ -27,6 +27,18 @@ p{margin:10px 0}
 table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
 td,th{border-bottom:1px solid #ddddd6;padding:9px 0}
 th:first-child{text-align:left}
+.note{display:block;font:13px/1.45 system-ui,sans-serif;text-transform:none;letter-spacing:0}
+#silence h2{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#silence h2:focus-within{position:static;clip-path:none;width:auto;height:auto}
+blockquote{margin:24px 0 18px;font:clamp(34px,3.4vw,52px)/1.08 Georgia,serif;letter-spacing:-.04em;text-wrap:balance}
+blockquote+p{font-size:13px;color:#65655e}
+#frosted ol{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+#frosted li{border-top:1px solid #cfcec7}
+#frosted li a{display:flex;justify-content:space-between;padding:12px 0;text-decoration:none;font-size:14px}
+#frosted li a:after{content:'↗';color:#66675e}
+#elsewhere table{font-size:14px;line-height:1.35}
+#elsewhere :is(td,th):nth-child(2){padding-inline:12px}
+#elsewhere :is(td,th):last-child{text-align:right}
 @media(max-width:950px){main{columns:2}}
 @media(max-width:620px){main{columns:1}body{padding:24px 6vw}}
 </style>
@@ -34,44 +46,99 @@ th:first-child{text-align:left}
 <h1>Open Tabs</h1>
 <p>Things I’ve spent an unreasonable amount of time looking at.</p>
 <nav aria-label="Filter by topic"></nav>
-<main><article id="coffee-under-a-canopy" data-tag="Spaces"><p><img src="diner.svg" alt="A Googie diner with an upswept roof and a starburst sign"></p><small>Spaces · <time datetime="2026-12-18">18 Dec 2026</time></small><h2><a href="#coffee-under-a-canopy">Coffee under a canopy</a></h2>
-<p><a target="_blank" rel="noopener noreferrer" href="https://panns.com/page/the-building">Helen Liu Fong and Pann’s ↗</a></p>
-<p>I’d like a black coffee and a good view of the ceiling.</p>
+<main><article id="helen-liu-fong" data-tag="Spaces"><small>Spaces · <time datetime="2026-12-18">18 Dec 2026</time></small><h2><a href="#helen-liu-fong">Helen Liu Fong</a></h2><p><a target="_blank" rel="noopener noreferrer" href="https://en.wikipedia.org/wiki/Helen_Liu_Fong">Wikipedia ↗</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.metalocus.es/en/news/googie-dream-helen-liu-fongs-absent-presence">Portrait · Metalocus</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.latimes.com/lifestyle/image/story/2023-05-17/an-appreciation-of-restaurant-booths-in-los-angeles-and-what-they-provide">Pann’s · LA Times</a></p>
 </article>
-<article id="the-price-of-silence" data-tag="Internet"><small>Internet · <time datetime="2026-12-18">18 Dec 2026</time></small><h2><a href="#the-price-of-silence">The price of silence</a></h2><p>US individual plans, December 2026. Annual billing where available.</p>
+<article id="the-price-of-silence" data-tag="Internet"><small>Internet · <time datetime="2026-12-18">18 Dec 2026</time></small><h2><a href="#the-price-of-silence">The price of silence</a></h2><p>US ad-free plans · USD per year</p>
 <table>
 <thead>
 <tr>
-<th>Subscription</th>
-<th align="right">Per year</th>
+<th align="left">Platform</th>
+<th align="right">Annual cost</th>
 </tr>
 </thead>
 <tbody><tr>
-<td><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/premium">YouTube</a></td>
+<td align="left"><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/premium">YouTube Premium</a></td>
 <td align="right">$159.99</td>
 </tr>
 <tr>
-<td><a target="_blank" rel="noopener noreferrer" href="https://www.spotify.com/us/premium/">Spotify</a></td>
+<td align="left"><a target="_blank" rel="noopener noreferrer" href="https://www.spotify.com/us/premium/">Spotify Music</a></td>
 <td align="right">$155.88</td>
 </tr>
 <tr>
-<td><a target="_blank" rel="noopener noreferrer" href="https://help.tumblr.com/knowledge-base/premium/">Tumblr</a></td>
+<td align="left"><a target="_blank" rel="noopener noreferrer" href="https://help.tumblr.com/knowledge-base/premium/">Tumblr</a></td>
 <td align="right">$69.99</td>
 </tr>
 <tr>
-<td><strong>Total</strong></td>
+<td align="left"><a target="_blank" rel="noopener noreferrer" href="https://about.fb.com/news/2025/09/facebook-and-instagram-to-offer-subscription-for-no-ads-in-the-uk/">Instagram</a></td>
+<td align="right">No US plan</td>
+</tr>
+<tr>
+<td align="left"><a target="_blank" rel="noopener noreferrer" href="https://newsroom.tiktok.com/introducing-tiktok-ad-free-more-choices-for-how-you-experience-ads?lang=en-GB">TikTok</a></td>
+<td align="right">No US plan</td>
+</tr>
+<tr>
+<td align="left"><a target="_blank" rel="noopener noreferrer" href="https://help.pinterest.com/en/article/promoted-pins">Pinterest</a></td>
+<td align="right">No US plan</td>
+</tr>
+<tr>
+<td align="left"><strong>Three out of six</strong></td>
 <td align="right"><strong>$385.86</strong></td>
 </tr>
 </tbody></table>
+<p><small class="note">Spotify at $12.99 × 12. Music only. Creator sponsorships and some Tumblr promotions can still appear.</small></p>
 <p>And Pinterest still won’t take my money.</p>
 </article>
 <article id="frosted" data-tag="Objects"><p><img src="frost.svg" alt="Overlapping sheets of translucent blue acrylic"></p><small>Objects · <time datetime="2026-12-18">18 Dec 2026</time></small><h2><a href="#frosted">Frosted</a></h2>
 <p>How long before a clear phone case starts looking like a neglected amusement park ride’s plexiglass window?</p>
+<p><small>iPhone 17 Pro Max · Amazon</small></p>
+<ol>
+<li><a target="_blank" rel="noopener noreferrer" href="https://a.co/d/0bdr03lC">Case 01</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://a.co/d/02IaGFEY">Case 02</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://a.co/d/0cii4PMH">Case 03</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://a.co/d/0hyQoN91">Case 04 · Playful &amp; wavy</a></li>
+</ol>
 </article>
-<article id="first-things-first" data-tag="Reading"><small>Reading · <time datetime="2026-12-18">18 Dec 2026</time></small><h2><a href="#first-things-first">First things first</a></h2><p><a target="_blank" rel="noopener noreferrer" href="https://adbusters.org/campaigns/first-things-first-project">Ken Garland’s 1964 manifesto ↗</a></p>
-<p>Apparently graphic designers were already fed up with this six decades ago.</p>
+<article id="silence" data-tag="Reading"><small>Reading · <time datetime="2026-12-18">18 Dec 2026</time></small><h2><a href="#silence">Silence</a></h2><blockquote>
+<p>“Silence has become a luxury good.”</p>
+</blockquote>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.theguardian.com/media/2015/apr/12/matthew-crawford-distraction-is-a-kind-of-obesity-of-the-mind-the-world-beyond-your-head">Ed Cumming, <em>The Guardian</em></a> · 12 Apr 2015</p>
 </article>
-<article id="elsewhere" data-tag="Internet"><small>Internet · <time datetime="2026-12-18">18 Dec 2026</time></small><h2><a href="#elsewhere">Elsewhere</a></h2><p><a target="_blank" rel="noopener noreferrer" href="https://savee.com/">Savee</a> for a good scroll. <a target="_blank" rel="noopener noreferrer" href="https://www.are.na/">Are.na</a> for accidentally spending an hour on the history of diner furniture.</p>
+<article id="elsewhere" data-tag="Internet"><small>Internet · <time datetime="2026-12-18">18 Dec 2026</time></small><h2><a href="#elsewhere">Elsewhere</a></h2><p>Pinterest’s cooler cousins.</p>
+<table>
+<thead>
+<tr>
+<th align="left">Platform</th>
+<th align="left">Vibe</th>
+<th align="left">Ads?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><a target="_blank" rel="noopener noreferrer" href="https://savee.com/">Savee</a></td>
+<td align="left">Copenhagen art director on her day off</td>
+<td align="left">None</td>
+</tr>
+<tr>
+<td align="left"><a target="_blank" rel="noopener noreferrer" href="https://www.are.na/">Are.na</a></td>
+<td align="left">RISD thesis, year seven</td>
+<td align="left">None</td>
+</tr>
+<tr>
+<td align="left"><a target="_blank" rel="noopener noreferrer" href="https://myechoboard.com/">Echo</a></td>
+<td align="left">Old Pinterest on Swedish summer time</td>
+<td align="left">None</td>
+</tr>
+<tr>
+<td align="left"><a target="_blank" rel="noopener noreferrer" href="https://www.cosmos.so/">Cosmos</a></td>
+<td align="left">Concrete loft, very expensive cup</td>
+<td align="left">Separate shop</td>
+</tr>
+<tr>
+<td align="left"><a target="_blank" rel="noopener noreferrer" href="https://www.designspiration.com/">Designspiration</a></td>
+<td align="left">Owns the entire Pantone fan deck</td>
+<td align="left">Unclear</td>
+</tr>
+</tbody></table>
 </article>
 <article id="diner-kitsch" data-tag="Spaces"><small>Spaces · <time datetime="2026-12-18">18 Dec 2026</time></small><h2><a href="#diner-kitsch">Diner kitsch</a></h2><p><a target="_blank" rel="noopener noreferrer" href="https://www.are.na/evan-collins-1522646491/diner-kitsch">Evan Collins’ archive ↗</a></p>
 <p>A small detour on the way to coffee.</p>
