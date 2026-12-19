@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Tabs — herebyhh</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:3vw 5vw;max-width:1560px;background:#faf9f5;color:#232420;font:16px/1.48 system-ui,sans-serif}
+header,nav{display:flex;align-items:center;flex-wrap:wrap;gap:1.4em}
+header{justify-content:space-between;border-bottom:1px solid;padding-bottom:14px}
+header,small{font:12px monospace;letter-spacing:.06em;text-transform:uppercase}
+header span:before{content:"";display:inline-block;width:10px;height:10px;background:#fa5224;border-radius:50%;margin-right:9px}
+h1,h2{font-weight:500;line-height:1;letter-spacing:-.055em}
+h1{font-size:clamp(60px,9vw,146px);margin:42px 0 14px}
+h2{font-size:29px;margin:9px 0 16px}
+nav{margin:36px 0 24px;gap:8px}
+button{font:inherit;font-size:14px;border:1px solid #ccccc6;border-radius:30px;background:none;padding:6px 14px;cursor:pointer;color:inherit}
+button[aria-pressed=true]{background:#232420;color:white;border-color:#232420}
+main{columns:3;column-gap:3vw}
+article{break-inside:avoid;border-top:1px solid #bbbcb4;padding:16px 0 38px;scroll-margin-top:20px}
+article:target{border-top-color:#f53}
+small{color:#696963}
+a{color:inherit;text-underline-offset:3px}
+h2 a,header a{text-decoration:none}
+a:hover,button:hover{color:#df4015}
+img{display:block;width:100%;margin-bottom:18px}
+p{margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid #ddddd6;padding:9px 0}
+th:first-child{text-align:left}
+@media(max-width:950px){main{columns:2}}
+@media(max-width:620px){main{columns:1}body{padding:24px 6vw}}
+</style>
+<header><span>herebyhh</span><a href="https://github.com/herebyhh/open-tabs">Source ↗</a></header>
+<h1>Open Tabs</h1>
+<p>Things I’ve spent an unreasonable amount of time looking at.</p>
+<nav aria-label="Filter by topic"></nav>
+<main><!--cards--></main>
+<script>
+const cards=[...document.querySelectorAll('article')],nav=document.querySelector('nav');
+function filter(tag){
+  for(const card of cards)card.hidden=tag!=='All'&&card.dataset.tag!==tag;
+  for(const button of nav.children)button.setAttribute('aria-pressed',button.textContent===tag);
+}
+for(const tag of new Set(['All',...cards.map(c=>c.dataset.tag)])){
+  const button=document.createElement('button');
+  button.textContent=tag;
+  button.onclick=()=>filter(tag);
+  nav.append(button);
+}
+filter('All');
+onhashchange=()=>{filter('All');document.getElementById(location.hash.slice(1))?.scrollIntoView()};
+</script>
+</html>

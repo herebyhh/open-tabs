@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Tabs — herebyhh</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:3vw 5vw;max-width:1560px;background:#faf9f5;color:#232420;font:16px/1.48 system-ui,sans-serif}
+header,nav{display:flex;align-items:center;flex-wrap:wrap;gap:1.4em}
+header{justify-content:space-between;border-bottom:1px solid;padding-bottom:14px}
+header,small{font:12px monospace;letter-spacing:.06em;text-transform:uppercase}
+header span:before{content:"";display:inline-block;width:10px;height:10px;background:#fa5224;border-radius:50%;margin-right:9px}
+h1,h2{font-weight:500;line-height:1;letter-spacing:-.055em}
+h1{font-size:clamp(60px,9vw,146px);margin:42px 0 14px}
+h2{font-size:29px;margin:9px 0 16px}
+nav{margin:36px 0 24px;gap:8px}
+button{font:inherit;font-size:14px;border:1px solid #ccccc6;border-radius:30px;background:none;padding:6px 14px;cursor:pointer;color:inherit}
+button[aria-pressed=true]{background:#232420;color:white;border-color:#232420}
+main{columns:3;column-gap:3vw}
+article{break-inside:avoid;border-top:1px solid #bbbcb4;padding:16px 0 38px;scroll-margin-top:20px}
+article:target{border-top-color:#f53}
+small{color:#696963}
+a{color:inherit;text-underline-offset:3px}
+h2 a,header a{text-decoration:none}
+a:hover,button:hover{color:#df4015}
+img{display:block;width:100%;margin-bottom:18px}
+p{margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid #ddddd6;padding:9px 0}
+th:first-child{text-align:left}
+@media(max-width:950px){main{columns:2}}
+@media(max-width:620px){main{columns:1}body{padding:24px 6vw}}
+</style>
+<header><span>herebyhh</span><a href="https://github.com/herebyhh/open-tabs">Source ↗</a></header>
+<h1>Open Tabs</h1>
+<p>Things I’ve spent an unreasonable amount of time looking at.</p>
+<nav aria-label="Filter by topic"></nav>
+<main><article id="coffee-under-a-canopy" data-tag="Spaces"><p><img src="diner.svg" alt="A Googie diner with an upswept roof and a starburst sign"></p><small>Spaces</small><h2><a href="#coffee-under-a-canopy">Coffee under a canopy</a></h2>
+<p><a href="https://panns.com/page/the-building">Helen Liu Fong and Pann’s ↗</a></p>
+<p>I’d like a black coffee and a good view of the ceiling.</p>
+</article>
+<article id="the-price-of-silence" data-tag="Internet"><small>Internet</small><h2><a href="#the-price-of-silence">The price of silence</a></h2><p>US individual plans, December 2026. Annual billing where available.</p>
+<table>
+<thead>
+<tr>
+<th>Subscription</th>
+<th align="right">Per year</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="https://www.youtube.com/premium">YouTube</a></td>
+<td align="right">$159.99</td>
+</tr>
+<tr>
+<td><a href="https://www.spotify.com/us/premium/">Spotify</a></td>
+<td align="right">$155.88</td>
+</tr>
+<tr>
+<td><a href="https://help.tumblr.com/knowledge-base/premium/">Tumblr</a></td>
+<td align="right">$69.99</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td align="right"><strong>$385.86</strong></td>
+</tr>
+</tbody></table>
+<p>And Pinterest still won’t take my money.</p>
+</article>
+<article id="frosted" data-tag="Objects"><p><img src="frost.svg" alt="Overlapping sheets of translucent blue acrylic"></p><small>Objects</small><h2><a href="#frosted">Frosted</a></h2>
+<p>How long before a clear phone case starts looking like a neglected amusement park ride’s plexiglass window?</p>
+</article>
+<article id="first-things-first" data-tag="Reading"><small>Reading</small><h2><a href="#first-things-first">First things first</a></h2><p><a href="https://adbusters.org/campaigns/first-things-first-project">Ken Garland’s 1964 manifesto ↗</a></p>
+<p>Apparently graphic designers were already fed up with this six decades ago.</p>
+</article>
+<article id="elsewhere" data-tag="Internet"><small>Internet</small><h2><a href="#elsewhere">Elsewhere</a></h2><p><a href="https://savee.com/">Savee</a> for a good scroll. <a href="https://www.are.na/">Are.na</a> for accidentally spending an hour on the history of diner furniture.</p>
+</article>
+<article id="diner-kitsch" data-tag="Spaces"><small>Spaces</small><h2><a href="#diner-kitsch">Diner kitsch</a></h2><p><a href="https://www.are.na/evan-collins-1522646491/diner-kitsch">Evan Collins’ archive ↗</a></p>
+<p>A small detour on the way to coffee.</p>
+</article></main>
+<script>
+const cards=[...document.querySelectorAll('article')],nav=document.querySelector('nav');
+function filter(tag){
+  for(const card of cards)card.hidden=tag!=='All'&&card.dataset.tag!==tag;
+  for(const button of nav.children)button.setAttribute('aria-pressed',button.textContent===tag);
+}
+for(const tag of new Set(['All',...cards.map(c=>c.dataset.tag)])){
+  const button=document.createElement('button');
+  button.textContent=tag;
+  button.onclick=()=>filter(tag);
+  nav.append(button);
+}
+filter('All');
+onhashchange=()=>{filter('All');document.getElementById(location.hash.slice(1))?.scrollIntoView()};
+</script>
+</html>
