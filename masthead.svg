@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="1000" height="236">
+  <rect width="1000" height="236" fill="#faf9f5"/>
+  <g fill="#232420" font-family="monospace" font-size="16" letter-spacing="1">
+    <circle cx="44" cy="37" r="7" fill="#fa5224"/>
+    <text x="62" y="43">HEREBYHH</text>
+    <text x="962" y="43" text-anchor="end">2026 — PRESENT</text>
+    <path stroke="#232420" d="M38 65H962"/>
+    <text x="32" y="190" font-family="Helvetica Neue,Arial,sans-serif" font-size="120" letter-spacing="-7">Open Tabs</text>
+  </g>
+  <g transform="translate(881 145)" fill="none" stroke="#fa5224" stroke-width="2">
+    <rect x="-74" y="-30" width="98" height="84" rx="8"/>
+    <rect x="-51" y="-43" width="98" height="84" rx="8" fill="#faf9f5"/>
+    <rect x="-28" y="-56" width="98" height="84" rx="8" fill="#fa5224"/>
+    <path stroke="#faf9f5" d="M-14 -42H56M-14 -32H16"/>
+  </g>
+</svg>
