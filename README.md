@@ -20,20 +20,6 @@ So here’s a little corner of the internet where I get to decide what sits next
 
 *Left, a good ceiling. Right, the ongoing search for a phone case that ages gracefully.*
 
-## What stays open
-
-[Spare and Rich](https://github.com/herebyhh/spare-and-rich) is where the photographs and videos go. [Hues by HH](https://github.com/herebyhh/huesbyhh) is for illustrations. This is where you can see what I had open in the other 37 tabs.
-
-**Spaces**　Helen Liu Fong, the upswept roof at [Pann’s](https://panns.com/page/the-building), the blinding optimism of Space Age Los Angeles. Can I order a single black coffee and sit under that ceiling for a while? Can I park?
-
-**Objects**　Frosted acrylic. Wavy phone cases. The unfortunate gap between wanting six different outfits for my phone and wanting to own less plastic.
-
-**Internet**　Browsers, bookmark folders, tiny digital bulletin boards. Which note app will let me take my notes with me if the company disappears? How much does it cost to make the ads go away?
-
-**Reading**　A manifesto, a paragraph, a stranger’s [meticulously organized collection of diner kitsch](https://www.are.na/evan-collins-1522646491/diner-kitsch). Whatever explains why the original tab is still open three hours later.
-
-The categories will probably change. The chairs have had a surprisingly good run.
-
 ## A few seconds is plenty
 
 I’d like someone with fifteen seconds to spare to get a pretty good sense of who lives here. Someone with five minutes might end up reading about coffee shop architecture. Both visits count.
